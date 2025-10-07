@@ -1,0 +1,48 @@
+Screen:
+    name: "signin"
+    MDScreen:
+        MDLabel:
+            text: "Sign In"
+            font_style: "H4"
+            halign: "center"
+            pos_hint: {"center_y": 0.9}
+            theme_text_color: "Custom"
+            text_color: 53/255, 56/255, 60/255, 1  # Applying custom text color for the header
+
+        MDTextField:
+            id: email_field
+            hint_text: "Email Address"
+            pos_hint: {"center_x": 0.5, "center_y": 0.75}
+            size_hint: 0.8, None
+            height: "40dp"
+            helper_text_mode: "on_focus"
+            input_filter: "email"
+            line_color_focus: 53/255, 56/255, 60/255, 1  # Focused text color
+            color_mode: "custom"
+            text_color: 53/255, 56/255, 60/255, 1  # Custom text color for the email input field
+
+        MDTextField:
+            id: password_field
+            hint_text: "Password"
+            pos_hint: {"center_x": 0.5, "center_y": 0.6}
+            size_hint: 0.8, None
+            height: "40dp"
+            password: True
+            helper_text_mode: "on_focus"
+            line_color_focus: 53/255, 56/255, 60/255, 1  # Focused text color
+            color_mode: "custom"
+            text_color: 53/255, 56/255, 60/255, 1  # Custom text color for the password field
+
+        MDRaisedButton:
+            text: "Sign In"
+            pos_hint: {"center_x": 0.5, "center_y": 0.4}
+            size_hint: None, None
+            width: "200dp"
+            height: "50dp"
+
+        MDLabel:
+            text: "Don't have an account? Sign Up"
+            theme_text_color: "Secondary"
+            pos_hint: {"center_x": 0.5, "center_y": 0.2}
+            text_color: 53/255, 56/255, 60/255, 1  # Applying custom text color for this label
+            

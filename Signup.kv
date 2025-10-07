@@ -1,0 +1,60 @@
+Screen:
+    name: "signup"
+    MDScreen:
+        MDLabel:
+            text: "Sign Up"
+            font_style: "H4"
+            halign: "center"
+            pos_hint: {"center_y": 0.9}
+            theme_text_color: "Custom"
+            text_color: 53/255, 56/255, 60/255, 1  # Applying the custom text color
+
+        MDTextField:
+            id: name_field
+            hint_text: "Full Name"
+            pos_hint: {"center_x": 0.5, "center_y": 0.75}
+            size_hint: 0.8, None
+            height: "40dp"
+            helper_text_mode: "on_focus"
+            line_color_focus: 53/255, 56/255, 60/255, 1  # Text color when focused (optional)
+            color_mode: "custom"
+            text_color: 53/255, 56/255, 60/255, 1  # Apply custom text color for the input text
+
+        MDTextField:
+            id: email_field
+            hint_text: "Email Address"
+            pos_hint: {"center_x": 0.5, "center_y": 0.6}
+            size_hint: 0.8, None
+            height: "40dp"
+            helper_text_mode: "on_focus"
+            input_filter: "email"
+            line_color_focus: 53/255, 56/255, 60/255, 1  # Focused text color (optional)
+            color_mode: "custom"
+            text_color: 53/255, 56/255, 60/255, 1  # Custom text color
+
+        MDTextField:
+            id: password_field
+            hint_text: "Password"
+            pos_hint: {"center_x": 0.5, "center_y": 0.45}
+            size_hint: 0.8, None
+            height: "40dp"
+            password: True
+            helper_text_mode: "on_focus"
+            line_color_focus: 53/255, 56/255, 60/255, 1  # Focused text color (optional)
+            color_mode: "custom"
+            text_color: 53/255, 56/255, 60/255, 1  # Custom text color
+
+        MDRaisedButton:
+            text: "Sign Up"
+            pos_hint: {"center_x": 0.5, "center_y": 0.3}
+            size_hint: None, None
+            width: "200dp"
+            height: "50dp"
+            md_bg_color: 1, 170/255, 23/255, 1  # Button color (optional, you can change this)
+
+        MDLabel:
+            text: "Don't have an account? Sign Up"
+            theme_text_color: "Secondary"
+            pos_hint: {"center_x": 0.5, "center_y": 0.2}
+            text_color: 53/255, 56/255, 60/255, 1  # Applying custom text color for this label
+            
